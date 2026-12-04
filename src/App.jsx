@@ -6,6 +6,7 @@ import Divisor from "./components/divisor.jsx";
 import Proyectos from "./components/proyectos.jsx";
 import Pie from "./components/pie.jsx";
 import Clientes from "./components/clientes.jsx";
+import Fondo from "./components/fondo.jsx";
 
 function Home() {
   return (
@@ -30,6 +31,7 @@ function Home() {
 function App() {
   return (
     <BrowserRouter>
+      <Fondo />
       <Routes>
         <Route path="/" element={<Home />} />
        {/* <Route path="/gracias" element={<Gracias />} /> */}

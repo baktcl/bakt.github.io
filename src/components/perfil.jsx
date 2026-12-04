@@ -9,7 +9,7 @@ function perfil() {
     <section class="about full-screen d-lg-flex justify-content-center align-items-center" id="about">
         <div class="container">
             <div class="row"> 
-                <div class="col-lg-7 col-md-12 col-12 align-items-center">
+                <div class="col-lg-12 col-md-12 col-12 align-items-center">
                     <div class="about-text">
                         <div class="animated animated-text">
                             <span class="mr-2 d-inline animated-item-2">Hola, soy</span>
@@ -55,13 +55,6 @@ function perfil() {
                         </div>
                     </div>
                 </div>
-
-                <div class="col-lg-5 col-md-12 col-12">
-                    <div class="about-image svg">
-                        <img src={bakt} class="img-fluid vector" alt="bakt" />
-                    </div>
-                </div>
-
             </div>
         </div>
     </section>
