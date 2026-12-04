@@ -1,4 +1,4 @@
-import bakt from "../images/bakt.svg";
+
 import linkedin from "../images/linkedin.svg";
 import codepen from "../images/Codepen-logo.svg";
 import github from "../images/github-logo.svg";
