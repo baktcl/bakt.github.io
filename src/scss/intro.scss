@@ -30,18 +30,12 @@
         flex-direction: row;
         gap: 1.5rem;
         .caja {
-            padding:2rem 1rem 0 0;
-            //filter: grayscale(100%);
             transition: 0.3s;
-            background: white;
-            border-radius: 15px;
-            padding: 2rem 1.5rem;
+            border-radius: 5px;
             width: 100%;
             &:hover {
                 //filter: grayscale(0%);
                 transition: 0.3s;
-                background: white;
-                box-shadow: 0 14px 28px rgba(0,0,0,0.10), 0 10px 10px rgba(0,0,0,0.10);
             }
             .img-intro { 
                 padding-bottom: 1rem;
@@ -72,7 +66,6 @@
     #introduccion {
         .cajas {
             .caja:hover {
-                background: white;
             }
         }
     }

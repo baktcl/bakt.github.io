@@ -1,10 +1,8 @@
 .proyecto {
-  padding: 1.7rem 1rem 1rem 1rem!important;
-  background: #212830;
-  border-radius: 15px;
+  background: #1A2026;
+  border-radius: 5px;
   opacity: 1;
   &:hover {
-    background: #212830;
   }
   h2, p, img, button {
     margin: 1rem;
@@ -12,8 +10,9 @@
 }
 
 .proyectos {
-  background-color: #1A2026;
   color: #f0f0f0;
+  background:#1A2026;
+
   .d-flex {
     height: auto;
   }
@@ -71,8 +70,6 @@
   background: #1A2026;
   border-radius: 15px;
   &:hover {
-    background: linear-gradient(var(--gradient-angle), #1A2026, rgb(255 255 255), #1A2026);
-    animation: brillo 10s linear 0s infinite normal forwards;
     backdrop-filter: blur(50px);
     transform-style: preserve-3d;
     transition: transform 0.15s ease-out;
@@ -115,7 +112,6 @@
   }
   .proyecto {
     &:hover {
-      background: #212830;
     }
   }
 }
