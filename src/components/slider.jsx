@@ -201,7 +201,7 @@ export default function SimpleSlider() {
           Ir a la web
         </a>
         <div class="d-flex">
-          <a href="/proyectos/Boceto-chile-agricola.pdf" rel="noreferrer" target="_blank" class="url" >
+          <a href="/proyectos/Boceto-Chile-Agricola.pdf" rel="noreferrer" target="_blank" class="url" >
             <img src={blank} width="45" alt="url" />
             Ver Boceto
           </a>
