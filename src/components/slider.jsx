@@ -74,7 +74,7 @@ export default function SimpleSlider() {
       <div class="proyecto">
         <img src={Guess} alt="logo" width="140"/>
         <p class="float-right">
-          <img src={Calendario} alt="calendario" width="40" />
+          <img src={Calendario} alt="calendario" width="40" style={{margin:'1rem 0!important'}} />
           2021
         </p>
         <h3>Guess</h3>
@@ -105,7 +105,7 @@ export default function SimpleSlider() {
       </div>
 
       <div class="proyecto">
-        <img src={Unired} alt="logo" width="140" style={{margin:'1rem 0'}} />
+        <img src={Unired} alt="logo" width="140" style={{margin:'0 0 0 -0.9rem'}} />
         <p class="float-right">
           <img src={Calendario} alt="calendario" width="40" />
           2024
@@ -266,7 +266,7 @@ export default function SimpleSlider() {
       </div>
 
       <div class="proyecto">
-        <img src={Vitamina} alt="logo" width="140" style={{margin:'1rem 0'}} />
+        <img src={Vitamina} alt="logo" width="140" />
         <p class="float-right">
           <img src={Calendario} alt="calendario" width="40" />
           2016
@@ -406,7 +406,7 @@ export default function SimpleSlider() {
       </div>
 
       <div class="proyecto">
-        <img src={Sercotec} alt="logo" width="140" style={{margin:'1rem 0'}} />
+        <img src={Sercotec} alt="logo" width="140" />
         <p class="float-right">
           <img src={Calendario} alt="calendario" width="40" />
           2019
