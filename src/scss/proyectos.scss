@@ -1,6 +1,5 @@
 .proyecto {
   background: #1A2026;
-  border-radius: 5px;
   opacity: 1;
   &:hover {
   }
@@ -68,7 +67,6 @@
 .slick-slide {
   padding: 1px;
   background: #1A2026;
-  border-radius: 15px;
   &:hover {
     backdrop-filter: blur(50px);
     transform-style: preserve-3d;
